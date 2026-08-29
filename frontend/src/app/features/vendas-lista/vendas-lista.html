@@ -1,0 +1,109 @@
+<style>
+/* FORÇANDO O ESTILO DIRETO NO HTML */
+.app-container {
+display: flex; height: 100vh; width: 100vw; font-family: 'Segoe UI', sans-serif;
+background: #0f172a; overflow: hidden; position: fixed; top: 0; left: 0;
+}
+
+.sidebar-dark {
+width: 240px; background: #1a1c23; display: flex; flex-direction: column;
+border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+.brand {
+padding: 25px; font-weight: bold; color: #fff; background: #111319;
+font-size: 1.2rem; border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-item {
+padding: 15px 20px; color: #a0aec0; cursor: pointer; transition: 0.3s;
+border-left: 4px solid transparent;
+}
+
+.nav-item:hover { background: rgba(255,255,255,0.05); color: #06b6d4; padding-left: 30px; }
+.nav-item.active { background: rgba(49, 130, 206, 0.2); color: white; border-left: 4px solid #3182ce; }
+
+.main-viewport {
+flex: 1; display: flex; flex-direction: column;
+background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+}
+
+.top-nav-blue {
+background: #2c4fa1; height: 60px; display: flex; justify-content: space-between;
+align-items: center; padding: 0 20px; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.btn-shortcut {
+background: #44c767; border: none; color: white; padding: 8px 15px;
+border-radius: 4px; font-weight: bold; margin-right: 10px; cursor: pointer;
+transition: 0.3s;
+}
+
+.btn-shortcut:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(68, 199, 103, 0.4); }
+
+.content-grid { padding: 40px; }
+
+.tech-panel {
+background: rgba(30, 41, 59, 0.8); backdrop-filter: blur(15px);
+border: 1px solid rgba(255,255,255,0.1); border-radius: 15px; padding: 25px;
+}
+
+.industrial-table { width: 100%; border-collapse: collapse; color: white; }
+.industrial-table th {
+text-align: left; color: #06b6d4; padding: 15px;
+border-bottom: 2px solid #2c4fa1; text-transform: uppercase; font-size: 11px;
+}
+
+.table-row td { padding: 18px 15px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+/* BOTÕES CRUD QUE SE MEXEM AO PASSAR O MOUSE */
+.btn-crud {
+background: #2d3748; border: 1px solid #4a5568; padding: 10px;
+border-radius: 8px; cursor: pointer; margin: 0 5px;
+transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-crud:hover { transform: scale(1.4); }
+.btn-crud.edit:hover { background: #3182ce; transform: scale(1.4) rotate(-15deg); box-shadow: 0 0 15px #3182ce; }
+.btn-crud.delete:hover { background: #e53e3e; transform: scale(1.4) rotate(15deg); box-shadow: 0 0 15px #e53e3e; }
+
+.text-green { color: #44c767; font-weight: bold; }
+.user-profile { display: flex; align-items: center; gap: 10px; font-weight: bold; }
+.status-dot { width: 10px; height: 10px; background: #44c767; border-radius: 50%; box-shadow: 0 0 10px #44c767; }
+</style>
+
+<div class="app-container">
+<aside class="sidebar-dark">
+<div class="brand">Talisson Dev</div>
+<nav class="side-nav">
+<div class="nav-item active">🏠 Início</div>
+<div class="nav-item">📦 Produtos</div>
+<div class="nav-item">💰 Vendas</div>
+<div class="nav-item">👥 Pessoas</div>
+</nav>
+</aside>
+
+<main class="main-viewport">
+<header class="top-nav-blue">
+<div class="left-actions">
+<span style="font-weight: bold; letter-spacing: 1px;">TALPROS // GESTÃO DE ATIVOS</span>
+</div>
+<div class="right-actions">
+<button class="btn-shortcut">PDV</button>
+<button class="btn-shortcut">Caixa</button>
+<div class="user-profile">
+<span>Talisson Oliveira</span>
+<div class="status-dot"></div>
+</div>
+</div>
+</header>
+<footer class="main-footer">
+<div>© 2026 - Todos os direitos reservados a Talisson Oliveira</div>
+<div class="footer-contacts">
+<span><b>📱</b> (84) 98743-9243</span>
+<span><b>📧</b> @talisson.oliveira14</span>
+</div>
+</footer>
+
+</main>
+</div>
